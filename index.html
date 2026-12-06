@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roast Machine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atmosphere" aria-hidden="true">
+      <div class="spot spot-a"></div>
+      <div class="spot spot-b"></div>
+      <div class="grain"></div>
+    </div>
+
+    <main class="stage">
+      <p class="brand">Roast Machine</p>
+
+      <section class="board" aria-live="polite">
+        <p id="insult" class="insult">Press the button. Brace yourself.</p>
+      </section>
+
+      <div class="actions">
+        <button id="roast-btn" type="button" class="roast-btn">
+          <span class="btn-label">Generate Insult</span>
+          <span class="btn-flash" aria-hidden="true"></span>
+        </button>
+        <p id="status" class="status" aria-live="polite"></p>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
